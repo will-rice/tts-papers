@@ -9,10 +9,17 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3848 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3855 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                      | Source      |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| 2026-11-28T02:35:35+00:00 | arxiv:2611.38447v1 | [CaDiS: Causal Diffusion Transformer for Streaming Speech Generation](papers/arxiv-2611-38447v1--abc43becf75c.md)                                                                          | arxiv       |
+| 2026-11-27T19:53:10+00:00 | arxiv:2611.38236v1 | [Can We Share Speech Data With Differential Privacy?](papers/arxiv-2611-38236v1--8cc87c3377aa.md)                                                                                          | arxiv       |
+| 2026-11-27T10:21:47+00:00 | arxiv:2611.37197v1 | [Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](papers/arxiv-2611-37197v1--ebf722e48c6c.md)                    | arxiv       |
+| 2026-11-27T05:33:38+00:00 | arxiv:2611.36921v1 | [WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](papers/arxiv-2611-36921v1--f55b2924e2d2.md)                                               | arxiv       |
+| 2026-11-26T18:23:56+00:00 | arxiv:2611.36516v1 | [An evaluation study of consonants in synthetic speech: fricatives stand out](papers/arxiv-2611-36516v1--29a121160549.md)                                                                  | arxiv       |
+| 2026-11-26T13:52:12+00:00 | arxiv:2611.36104v1 | [Prominence and Boundary Strength Modulation in Speech Synthesis](https://arxiv.org/abs/2611.36104v1)                                                                                      | arxiv       |
+| 2026-11-26T13:38:50+00:00 | arxiv:2611.36094v1 | [Codec training with implicit bandwidth extension for high fidelity speech synthesis](papers/arxiv-2611-36094v1--a64743a3bd76.md)                                                          | arxiv       |
 | 2026-11-25T12:05:52+00:00 | arxiv:2611.34241v1 | [TigerTTS: Draft-Guided Multi-Frame Parallel Speech-Token Language Model for Fast and Robust Text-to-Speech](papers/arxiv-2611-34241v1--92052e76a2bf.md)                                   | arxiv       |
 | 2026-11-25T07:56:16+00:00 | arxiv:2611.33937v1 | [InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS](papers/arxiv-2611-33937v1--8d6d1b95a3ea.md)                                                        | arxiv       |
 | 2026-11-25T05:12:42+00:00 | arxiv:2611.33786v1 | [Evaluating Cine and Tagged MRI-to-Speech Synthesis with Complementary Metrics and MRI-Free Controls](papers/arxiv-2611-33786v1--32c74f463689.md)                                          | arxiv       |
@@ -36,13 +43,6 @@ The 30 most recent of 3848 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-18T09:19:33+00:00 | arxiv:2611.24094v1 | [21Codec: Decoder-side Speaker Control for Text-to-Speech](papers/arxiv-2611-24094v1--385b002de7e9.md)                                                                                     | arxiv       |
 | 2026-11-17T11:45:52+00:00 | arxiv:2611.22628v1 | [Back to Mel: Learning to Bridge Fidelity and Perception in Generative Speech Enhancement](papers/arxiv-2611-22628v1--bf5b6f50b312.md)                                                     | arxiv       |
 | 2026-11-17T11:15:39+00:00 | arxiv:2611.22593v1 | [High-Fidelity Binarized Neural Vocoder](papers/arxiv-2611-22593v1--ffed3f05108b.md)                                                                                                       | arxiv       |
-| 2026-11-16T10:05:53+00:00 | arxiv:2611.20822v1 | [No-Shot Text-to-Speech: Limitations of Zero-Shot TTS and its Evaluation Methods in Representing Queer and Transgender Voices](papers/arxiv-2611-20822v1--2b6af82f4cce.md)                 | arxiv       |
-| 2026-11-15T06:29:18+00:00 | arxiv:2611.19832v1 | [ProTTS: End-to-End Prominence-aware Natural and Controllable Text-to-Speech via Automatic Word Stress Discovery](papers/arxiv-2611-19832v1--3540b9715207.md)                              | arxiv       |
-| 2026-11-15T06:15:45+00:00 | arxiv:2611.19826v1 | [Where Is Rank-1 DiM Refusal Intervenable in Multimodal LM Derivatives?](papers/arxiv-2611-19826v1--abdc0623f1de.md)                                                                       | arxiv       |
-| 2026-11-15T04:26:37+00:00 | arxiv:2611.19787v1 | [Rethinking Post-Training for Expressive Zero-Shot Text-to-Speech](papers/arxiv-2611-19787v1--b6844218678e.md)                                                                             | arxiv       |
-| 2026-11-15T00:00:00+00:00 | arxiv:2611.20254   | [VoxMel TTS Technical Report](papers/arxiv-2611-20254--6cfa777b9091.md)                                                                                                                    | huggingface |
-| 2026-11-14T04:06:17+00:00 | arxiv:2611.19145v1 | [A Systematic Study of Cross-Token Transfer for Data-Efficient Non-Verbal Text-to-Speech](papers/arxiv-2611-19145v1--e13d2fc308e6.md)                                                      | arxiv       |
-| 2026-11-14T00:09:46+00:00 | arxiv:2611.19030v1 | [Beyond Controllability: Speaker Diversity in Instruction-Guided Text-to-Speech](papers/arxiv-2611-19030v1--c31496a12a0f.md)                                                               | arxiv       |
 
 <!-- papers-index:end -->
 
