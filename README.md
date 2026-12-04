@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3863 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3864 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                   | Source      |
 | ------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-02T12:32:38+00:00 | arxiv:2612.03742v1 | [Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition](papers/arxiv-2612-03742v1--846603238950.md)                      | arxiv       |
 | 2026-12-01T14:04:16+00:00 | arxiv:2612.01849v1 | [Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech](papers/arxiv-2612-01849v1--ac61173bce20.md)                                           | arxiv       |
 | 2026-12-01T13:38:01+00:00 | arxiv:2612.01804v1 | [Exploring Text-to-Speech as a Data Source for Speaker Diarization](papers/arxiv-2612-01804v1--99b86b4fb430.md)                                                         | arxiv       |
 | 2026-12-01T11:50:41+00:00 | arxiv:2612.01613v1 | [Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments](papers/arxiv-2612-01613v1--98cddbc6dda5.md)                                               | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 3863 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-20T20:14:17+00:00 | arxiv:2611.28290v1 | [Preserving Prosody in Speaker Anonymization](papers/arxiv-2611-28290v1--d787ca9f877b.md)                                                                               | arxiv       |
 | 2026-11-20T16:11:09+00:00 | arxiv:2611.27784v1 | [Neural Defend ARCAS 290M: A Robust Foundation Model for AI-Generated Audio Detection](papers/arxiv-2611-27784v1--14c9c7c246b7.md)                                      | arxiv       |
 | 2026-11-20T13:29:30+00:00 | arxiv:2611.27601v1 | [PromptTTSD: Controllable Text to Spoken Dialogue Synthesis with Open-Ended Text Descriptions](papers/arxiv-2611-27601v1--f0e6eb05de7e.md)                              | arxiv       |
-| 2026-11-20T07:07:38+00:00 | arxiv:2611.27215v1 | [Neural Defend Ranks #1 in Global Audio Deepfake Detection Benchmark - ARCAS on the Podonos Independent Leaderboard](papers/arxiv-2611-27215v1--086b25c63713.md)        | arxiv       |
 
 <!-- papers-index:end -->
 
