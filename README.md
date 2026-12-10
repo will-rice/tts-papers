@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3879 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3881 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                         | Source      |
 | ------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-08T18:56:01+00:00 | arxiv:2612.13683v1 | [Streaming Speech Generation over CXL Shared Memory](papers/arxiv-2612-13683v1--0f79962b8234.md)                                                                                              | arxiv       |
+| 2026-12-08T08:43:51+00:00 | arxiv:2612.12745v1 | [Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction](papers/arxiv-2612-12745v1--250fed253580.md)                                         | arxiv       |
 | 2026-12-07T20:52:34+00:00 | arxiv:2612.12071v1 | [Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS](papers/arxiv-2612-12071v1--84bf4c561461.md)                                      | arxiv       |
 | 2026-12-07T15:56:24+00:00 | arxiv:2612.11353v1 | [Examining Phone Interpolation in Text-to-Speech Continua for Speech Perception Research: A Test of the Ganong Effect](papers/arxiv-2612-11353v1--f944b9c4bf50.md)                            | arxiv       |
 | 2026-12-07T08:53:01+00:00 | arxiv:2612.10625v1 | [UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis](papers/arxiv-2612-10625v1--bb5099925e86.md)                              | arxiv       |
@@ -41,8 +43,6 @@ The 30 most recent of 3879 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-27T19:53:10+00:00 | arxiv:2611.38236v1 | [Can We Share Speech Data With Differential Privacy?](papers/arxiv-2611-38236v1--8cc87c3377aa.md)                                                                                             | arxiv       |
 | 2026-11-27T10:21:47+00:00 | arxiv:2611.37197v1 | [Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](papers/arxiv-2611-37197v1--ebf722e48c6c.md)                       | arxiv       |
 | 2026-11-27T05:33:38+00:00 | arxiv:2611.36921v1 | [WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](papers/arxiv-2611-36921v1--f55b2924e2d2.md)                                                  | arxiv       |
-| 2026-11-26T18:23:56+00:00 | arxiv:2611.36516v1 | [An evaluation study of consonants in synthetic speech: fricatives stand out](papers/arxiv-2611-36516v1--29a121160549.md)                                                                     | arxiv       |
-| 2026-11-26T13:52:12+00:00 | arxiv:2611.36104v1 | [Prominence and Boundary Strength Modulation in Speech Synthesis](papers/arxiv-2611-36104v1--7c2f66771414.md)                                                                                 | arxiv       |
 
 <!-- papers-index:end -->
 
