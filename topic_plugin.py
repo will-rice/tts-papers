@@ -64,13 +64,16 @@ TTS_PHRASES = (
 # Bare "TTS" needs word boundaries: a substring match would hit every "https://".
 TTS_ACRONYM = re.compile(r"\btts\b")
 
+# "GAN" as a word in any case, or a capitalized GAN suffix (StarGAN, HiFiGAN).
+# A plain substring would hit "began", "Luganda" and "organization".
+GAN_TERM = re.compile(r"(?i:\bgans?\b)|GANs?\b")
+
 ML_PHRASES = (
     "machine learning",
     "deep learning",
     "neural",
     "transformer",
     "diffusion",
-    "gan",
     "generative",
     "self-supervised",
     "multimodal",
@@ -124,11 +127,12 @@ def accept_topic(paper: Paper) -> TopicDecision:
     Returns:
         Acceptance decision with the rule that decided it.
     """
-    text = f"{paper.title} {paper.abstract}".lower()
+    raw_text = f"{paper.title} {paper.abstract}"
+    text = raw_text.lower()
     excluded = next((phrase for phrase in EXCLUDED_PHRASES if phrase in text), None)
     if excluded is not None:
         return TopicDecision(False, f"matched excluded term: {excluded}")
-    if not any(phrase in text for phrase in ML_PHRASES):
+    if not (any(phrase in text for phrase in ML_PHRASES) or GAN_TERM.search(raw_text)):
         return TopicDecision(False, "missing ML signal")
     if not (any(phrase in text for phrase in TTS_PHRASES) or TTS_ACRONYM.search(text)):
         return TopicDecision(False, "missing TTS signal")
