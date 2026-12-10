@@ -470,7 +470,11 @@ WER and LSE-D. Input modalities include audio (A), video (V), enrollment
 audio (E), or their combinations. Enrollment audio is derived from the
 clean reference.
 
+![](arxiv-2505-11391--ef0becfe44bf.figures/figure-1.svg)
+
 (a) Speech quality
+
+![](arxiv-2505-11391--ef0becfe44bf.figures/figure-2.svg)
 
 (b) Speaker similarity
 
@@ -519,6 +523,8 @@ extracted from a pretrained SSL model and inputs them into
 using the _LRS3-CHiME3_ dataset.
 
 ## 5 Results
+
+![](arxiv-2505-11391--ef0becfe44bf.figures/figure-3.svg)
 
 Figure 2: ASR performance on the AVSE task in terms of WER.
 
