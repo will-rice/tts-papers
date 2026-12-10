@@ -1,11 +1,11 @@
 # Title index
 
-3881 papers by publication year, newest first. Each year lists one paper per line: date, title, and a link to its markdown, or to its source when it is not converted.
+3879 papers by publication year, newest first. Each year lists one paper per line: date, title, and a link to its markdown, or to its source when it is not converted.
 
-- [2026](2026.md): 851 papers
+- [2026](2026.md): 850 papers
 - [2025](2025.md): 782 papers
 - [2024](2024.md): 583 papers
-- [2023](2023.md): 423 papers
+- [2023](2023.md): 422 papers
 - [2022](2022.md): 361 papers
 - [2021](2021.md): 287 papers
 - [2020](2020.md): 262 papers
