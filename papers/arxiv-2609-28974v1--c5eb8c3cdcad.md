@@ -259,6 +259,8 @@ the same NFE removes this confound. Additional steps reduce the WER
 penalty under W4 (right panel) without closing the UTMOS gap (left
 panel), which widens with the number of steps on Supertonic.
 
+![](arxiv-2609-28974v1--c5eb8c3cdcad.figures/figure-2.svg)
+
 Figure 2: W4 per-channel versus sampling steps (NFE). Left,
 $`\Delta`$UTMOS of the W4 run against fp at the same NFE (matched,
 solid) and against the single default-step fp run, fp@8 for Supertonic
