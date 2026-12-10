@@ -78,6 +78,8 @@ GANs \[20\] and DNN-based speech synthesis with stacked bottleneck
 features \[21\]. In this paper, we apply multi-task learning to the
 Tacotron-based TTS for prosody modeling.
 
+![](arxiv-2008-05284--a3a1bfa2dcda.figures/figure-1.svg)
+
 Fig. 1: Block diagrams of the proposed (a) MTL-Tacotron, and (b) prosody
 generator. MTL-Tacotron employs a prosody generator to explicitly model
 prosodic phrasing. The prosody generator produces prosody embedding
@@ -296,6 +298,8 @@ embeddings directly. Therefore, WE-Tacotron serves as the contrastive
 model for MTL-Tacotron and PE-Tacotron to show the advantage of the
 proposed prosody embedding.
 
+![](arxiv-2008-05284--a3a1bfa2dcda.figures/figure-2.svg)
+
 Fig. 2: Block diagrams of the baseline frameworks (a) WE-Tacotron, and
 (b) PE-Tacotron. Griffin-Lim algorithm is not involved in training. SP
 denotes mel-spectrum speech features.
@@ -427,6 +431,8 @@ for long sentences for T100 and T200, which is encouraging.
 
 TABLE II: The preference percentage (%) with 95% confidence interval six
 competing pairs on common test data.
+
+![](arxiv-2008-05284--a3a1bfa2dcda.figures/figure-3.svg)
 
 Fig. 3: The preference percentage (%) with 95% confidence interval
 between Tacotron and MTL-Tacotron for various text length.
