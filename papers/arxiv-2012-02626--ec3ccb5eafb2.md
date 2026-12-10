@@ -95,6 +95,8 @@ information. But the two separate Tacotron-like encoders project context
 features into two different domains. This may result in the exposure
 bias during model training and inference.
 
+![](arxiv-2012-02626--ec3ccb5eafb2.figures/figure-1.svg)
+
 Figure 1: Prosody boundary
 
 Chinese utterance can be analysed in a hierarchical structure shown in
@@ -216,11 +218,19 @@ $`\boldsymbol{h}_{v}\in\mathbb{R}^{D}`$ \[34, 35\].
 
 ### 3.1 Prosody boundary modelling
 
+![](arxiv-2012-02626--ec3ccb5eafb2.figures/figure-2.svg)
+
 (a) $`PPH_{1}`$
+
+![](arxiv-2012-02626--ec3ccb5eafb2.figures/figure-3.svg)
 
 (b) $`PPH_{2}`$
 
+![](arxiv-2012-02626--ec3ccb5eafb2.figures/figure-4.svg)
+
 (c) $`PPH_{3}`$
+
+![](arxiv-2012-02626--ec3ccb5eafb2.figures/figure-5.svg)
 
 (d) $`IPH_{2}`$
 
@@ -379,9 +389,15 @@ is the information converted from sequential text to a non-Euclidean
 space, which requires a graph encoder to compute and pass the messages
 embedded in nodes and edges of the input graph.
 
+![](arxiv-2012-02626--ec3ccb5eafb2.figures/figure-6.svg)
+
 (a) Graph-to-Sequence TTS
 
+![](arxiv-2012-02626--ec3ccb5eafb2.figures/figure-7.svg)
+
 (b) Graph Sequential Encoder
+
+![](arxiv-2012-02626--ec3ccb5eafb2.figures/figure-8.svg)
 
 (c) Graph Neural Network Propagation
 
@@ -495,7 +511,7 @@ rhythm. Besides the spectrogram of the end part of the GraphPB model has
 more energy than that of Tacotron2, which shows better rhythm at the end
 of the audio.
 
-![](arxiv-2012-02626--ec3ccb5eafb2.figures/figure-1.webp)
+![](arxiv-2012-02626--ec3ccb5eafb2.figures/figure-9.webp)
 
 Figure 4: Comparison of Tacotron2 and GraphPB
 
