@@ -319,6 +319,8 @@ Impact of the weighting factor $`w_{t}`$ is left for future study.
 
 ### 3.2 Contextual Mel Spectrogram Autoencoder
 
+![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-1.svg)
+
 Figure 1: The structure of the Mel spectrogram autoencoder. The
 left-hand side illustrates the encoder, which outputs the mean and
 variance of the encoder distribution $`q_{\phi}(z|Y)`$. The right-hand
@@ -417,6 +419,8 @@ where
 $`Z_{\mathbf{t}}^{b_{m}:e_{m}}:=(1-t_{m})Z^{b_{m}:e_{m}}+t_{m}W^{b_{m}:e_{m}}`$
 in each block $`m`$.
 
+![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-2.svg)
+
 Figure 2: Illustration of the ARDiT training scheme with $`B=2`$ and
 $`S=1`$. The attention mask is depicted on the left, while the right
 displays the input and output of the ARDiT model during training. The
@@ -436,6 +440,8 @@ training efficiency. It allows us to evaluate the velocity field
 $`v_{\theta}(Z_{\mathbf{t}}^{b_{m}:e_{m}};t_{m},C,Z^{<b_{m}})`$ on all
 the blocks in $`Z_{\mathbf{t}}`$ with a single neural network
 evaluation.
+
+![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-3.svg)
 
 Figure 3: Depiction of the ARDiT inference scheme with $`B=2`$. The
 attention mask is shown on the left, while the right presents the input
@@ -665,6 +671,8 @@ performed a t-test comparing ARDiTs with the best baseline model
 (underlined).
 
 ### 4.4 Effect of the Block Size
+
+![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-4.svg)
 
 Figure 4: Effects of different block sizes $`B`$ on ARDiT training.
 Training efficiency decreases as block size $`B`$ increases.
@@ -1449,6 +1457,8 @@ sequence $`Z,Z_{\mathbf{t}}`$ during training or add sentinel tokens as
 done in \[69\], as the relative position information of the speech
 tokens is already encoded in their position embeddings.
 
+![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-5.svg)
+
 Figure 5: Illustration of the Fill-in-the-middle (FIM) training scheme
 of ARDiT for text-to-speech. The attention mask is displayed on the
 left, and the ARDiT model’s input and output during FIM training are
@@ -1462,6 +1472,8 @@ $`(C,Z^{<N_{\text{L}}},Z^{\geq N_{\text{R}}},Z^{N_{\text{L}}:e_{m-1}},Z_{t}^{b_{
 Here we reordered the sequence to enable autoregressive generation with
 KV cache. Figure 6 gives an illustration of the ARDiT FIM inference
 scheme.
+
+![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-6.svg)
 
 Figure 6: Depiction of the Fill-in-the-middle (FIM) inference scheme of
 ARDiT for text-to-speech. The attention mask is presented on the left,
@@ -1495,6 +1507,8 @@ apply this strategy for zero-shot TTS evaluations.
 
 ## Appendix G Network Architecture Details
 
+![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-7.svg)
+
 Figure 7: Modified DiT Block, with RoPE and individual timing for each
 token.
 
@@ -1521,6 +1535,8 @@ field, the Transformer output is segmented and linearly projected to
 blocks of shape $`\mathbb{R}^{B\times D_{\text{latent}}}`$. We assign a
 fixed time $`t=-1`$ to phoneme tokens, $`t=0`$ to clean tokens, and
 $`t\in(0,1]`$ to noisy tokens.
+
+![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-8.svg)
 
 Figure 8: Mel spectrogram decoder architecture.
 
@@ -1631,15 +1647,15 @@ instructions with test examples are provided in Figure 9,  10 and  11,
 which are the screenshots of the webpages shown to the listeners during
 the test \[126\].
 
-![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-1.webp)
+![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-9.webp)
 
 Figure 9: Screenshot of speech naturalness test for zero-shot TTS.
 
-![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-2.webp)
+![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-10.webp)
 
 Figure 10: Screenshot of speaker similarity test for zero-shot TTS.
 
-![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-3.webp)
+![](arxiv-2406-05551--ede1ee5bcf8f.figures/figure-11.webp)
 
 Figure 11: Screenshot of speech naturalness test for speech editing.
 
