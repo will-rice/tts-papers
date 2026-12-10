@@ -230,6 +230,8 @@ Figure 5):
 This represents a substantial expansion over the 2021 study (Müller et
 al., 2022b), which used only 13 attacks from ASVspoof 2019 LA.
 
+![](arxiv-2605-26136--b1d1f0fafabb.figures/figure-1.svg)
+
 Figure 1. Human accuracy on real vs. fake samples in 2021 and 2026.
 Accuracy on fakes is stable (72.9 %$`\to`$71.2 %), but accuracy on real
 samples dropped sharply (72.7 %$`\to`$64.1 %), indicating growing
@@ -250,6 +252,8 @@ We exclude participants who completed fewer than 5 rounds and attacks
 with fewer than 10 judgments, retaining 1,768  participants and 138
  attacks for the 2026 study (Table 1).
 
+![](arxiv-2605-26136--b1d1f0fafabb.figures/figure-2.svg)
+
 Figure 2. Demographic analysis of the 2026 study. (a) Accuracy by age
 bracket (18–49); each dot is one participant, horizontal lines show
 medians. (b) Accuracy by self-rated IT skill (1=novice, 5=expert):
@@ -257,6 +261,8 @@ levels 1–4 are indistinguishable (median $`{\sim}`$67%), but self-rated
 experts (skill=5) score $`{\sim}`$4 pp higher (median 72%), a small but
 statistically significant effect. (c) Accuracy by native English speaker
 status.
+
+![](arxiv-2605-26136--b1d1f0fafabb.figures/figure-3.svg)
 
 Figure 3. Human (colored) and ML detector (grey) accuracy per TTS
 architecture group (red) and on real samples (blue), sorted by human
@@ -319,6 +325,8 @@ round 50. This mirrors the 2021 study, where immediate feedback likewise
 helped participants calibrate quickly but offered diminishing returns
 beyond the initial learning phase.
 
+![](arxiv-2605-26136--b1d1f0fafabb.figures/figure-4.svg)
+
 Figure 4. Learning effect: accuracy by round number (blue, 10-round
 moving average with 95% CI, left axis) and number of active participants
 (grey, right axis). Accuracy plateaus after $`{\sim}`$20 rounds;
@@ -379,6 +387,8 @@ ML detectors remain effective across all conditions. Future work should
 extend this paradigm to multilingual settings, track longitudinal
 changes in listener behavior, and explore human–ML collaborative
 detection.
+
+![](arxiv-2605-26136--b1d1f0fafabb.figures/figure-5.svg)
 
 Figure 5. Human accuracy for each individual TTS/VC system (fake samples
 only, minimum 10 judgments), sorted by descending accuracy. Error bars
