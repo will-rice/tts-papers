@@ -9,10 +9,14 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3879 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3883 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                         | Source      |
 | ------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-10T03:04:08+00:00 | arxiv:2612.16022v1 | [LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS](papers/arxiv-2612-16022v1--1214810d849a.md)                                                | arxiv       |
+| 2026-12-09T21:15:46+00:00 | arxiv:2612.15798v1 | [Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters](papers/arxiv-2612-15798v1--8f6e1ef4a286.md)                       | arxiv       |
+| 2026-12-09T05:48:34+00:00 | arxiv:2612.14389v1 | [Xing-Audio Technical Report](papers/arxiv-2612-14389v1--e130464776be.md)                                                                                                                     | arxiv       |
+| 2026-12-09T04:29:43+00:00 | arxiv:2612.14317v1 | [Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets](papers/arxiv-2612-14317v1--c902f644296b.md)                                                   | arxiv       |
 | 2026-12-08T18:56:01+00:00 | arxiv:2612.13683v1 | [Streaming Speech Generation over CXL Shared Memory](papers/arxiv-2612-13683v1--0f79962b8234.md)                                                                                              | arxiv       |
 | 2026-12-08T08:43:51+00:00 | arxiv:2612.12745v1 | [Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction](papers/arxiv-2612-12745v1--250fed253580.md)                                         | arxiv       |
 | 2026-12-07T20:52:34+00:00 | arxiv:2612.12071v1 | [Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS](papers/arxiv-2612-12071v1--84bf4c561461.md)                                      | arxiv       |
@@ -39,10 +43,6 @@ The 30 most recent of 3879 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-01T06:04:53+00:00 | arxiv:2612.01053v1 | [Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution](papers/arxiv-2612-01053v1--4583f61b1064.md)                            | arxiv       |
 | 2026-12-01T03:15:22+00:00 | arxiv:2612.00824v1 | [UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis](papers/arxiv-2612-00824v1--fcc501336c48.md)                                                                             | arxiv       |
 | 2026-11-30T10:03:53+00:00 | arxiv:2611.40840v1 | [Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input](papers/arxiv-2611-40840v1--cc7a66d0ce00.md)                                                | arxiv       |
-| 2026-11-28T02:35:35+00:00 | arxiv:2611.38447v1 | [CaDiS: Causal Diffusion Transformer for Streaming Speech Generation](papers/arxiv-2611-38447v1--abc43becf75c.md)                                                                             | arxiv       |
-| 2026-11-27T19:53:10+00:00 | arxiv:2611.38236v1 | [Can We Share Speech Data With Differential Privacy?](papers/arxiv-2611-38236v1--8cc87c3377aa.md)                                                                                             | arxiv       |
-| 2026-11-27T10:21:47+00:00 | arxiv:2611.37197v1 | [Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](papers/arxiv-2611-37197v1--ebf722e48c6c.md)                       | arxiv       |
-| 2026-11-27T05:33:38+00:00 | arxiv:2611.36921v1 | [WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](papers/arxiv-2611-36921v1--f55b2924e2d2.md)                                                  | arxiv       |
 
 <!-- papers-index:end -->
 
