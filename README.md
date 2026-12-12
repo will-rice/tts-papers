@@ -9,7 +9,7 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3883 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3884 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                         | Source      |
 | ------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
@@ -17,6 +17,7 @@ The 30 most recent of 3883 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-09T21:15:46+00:00 | arxiv:2612.15798v1 | [Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters](papers/arxiv-2612-15798v1--8f6e1ef4a286.md)                       | arxiv       |
 | 2026-12-09T05:48:34+00:00 | arxiv:2612.14389v1 | [Xing-Audio Technical Report](papers/arxiv-2612-14389v1--e130464776be.md)                                                                                                                     | arxiv       |
 | 2026-12-09T04:29:43+00:00 | arxiv:2612.14317v1 | [Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets](papers/arxiv-2612-14317v1--c902f644296b.md)                                                   | arxiv       |
+| 2026-12-09T00:00:00+00:00 | arxiv:2612.15631   | [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](papers/arxiv-2612-15631--8604e69a79a3.md)                                                                   | huggingface |
 | 2026-12-08T18:56:01+00:00 | arxiv:2612.13683v1 | [Streaming Speech Generation over CXL Shared Memory](papers/arxiv-2612-13683v1--0f79962b8234.md)                                                                                              | arxiv       |
 | 2026-12-08T08:43:51+00:00 | arxiv:2612.12745v1 | [Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction](papers/arxiv-2612-12745v1--250fed253580.md)                                         | arxiv       |
 | 2026-12-07T20:52:34+00:00 | arxiv:2612.12071v1 | [Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS](papers/arxiv-2612-12071v1--84bf4c561461.md)                                      | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 3883 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-01T09:13:05+00:00 | arxiv:2612.01343v1 | [BA: Right Words, Wrong Dialect. Standard Metrics Pick the Wrong Model for Egyptian Arabic Voice Cloning](papers/arxiv-2612-01343v1--95ac7dec085d.md)                                         | arxiv       |
 | 2026-12-01T06:04:53+00:00 | arxiv:2612.01053v1 | [Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution](papers/arxiv-2612-01053v1--4583f61b1064.md)                            | arxiv       |
 | 2026-12-01T03:15:22+00:00 | arxiv:2612.00824v1 | [UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis](papers/arxiv-2612-00824v1--fcc501336c48.md)                                                                             | arxiv       |
-| 2026-11-30T10:03:53+00:00 | arxiv:2611.40840v1 | [Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input](papers/arxiv-2611-40840v1--cc7a66d0ce00.md)                                                | arxiv       |
 
 <!-- papers-index:end -->
 
