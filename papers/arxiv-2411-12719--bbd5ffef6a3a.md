@@ -620,7 +620,15 @@ systems, but it remains to be seen how large $`n`$ can be before
 cognitive overload starts impacting the scores. For detailed scores,
 please refer to Table 4.
 
-[TABLE]
+| System | $`\mu`$ | $`\sigma`$ | CI   |
+| ------ | ------- | ---------- | ---- |
+| FS2    | 63.12   | 21.30      | 0.93 |
+| ST2    | 65.15   | 21.76      | 0.95 |
+| VITS-R | 68.47   | 19.70      | 0.86 |
+| VITS   | 68.99   | 19.67      | 0.86 |
+| ANC    | 73.62   | 19.56      | 0.79 |
+| XTTS   | 73.65   | 18.52      | 0.86 |
+| REF    | 76.39   | 18.05      | 0.81 |
 
 Table 4: MUSHRA-Extended scores with 95% CI for Hindi.
 
@@ -1350,6 +1358,10 @@ large human rating dataset, to further support research in this area.
 
 ### A.1 Instructions For MUSHRA
 
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-8.svg)
+
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-9.svg)
+
 Figure 7: Guidelines sent to participants taking the MUSHRA test. They
 were given a live demo of the rating page and walked through the
 guideline sheet.
@@ -1415,9 +1427,11 @@ comparing a subset of listeners and utterances to the scores obtained
 using all listeners and utterances. Similar trends are observed as in
 the case of Hindi.
 
-![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-8.webp)
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-10.webp)
 
 Figure 8: Spearman rank correlation of MUSHRA scores in Tamil
+
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-11.svg)
 
 Figure 9: Summary of participant responses from the post-evaluation
 survey conducted after the MUSHRA test.
@@ -1496,22 +1510,22 @@ Similar to Figure 5, we visualize the granular ratings across the
 objective and perceptual dimensions for English in Figure 11 and, Tamil
 in Figure 10.
 
-![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-9.webp)
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-12.webp)
 
 (a) Objective (Tamil)
 
-![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-10.webp)
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-13.webp)
 
 (b) Perceptual (Tamil)
 
 Figure 10: Visualization of the 6 objective and 3 perceptual dimensions
 of the MUSHRA-DG test.
 
-![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-11.webp)
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-14.webp)
 
 (a) Objective (English)
 
-![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-12.webp)
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-15.webp)
 
 (b) Perceptual (English)
 
@@ -1572,7 +1586,7 @@ these ethical dimensions, ensuring that the development and evaluation
 of TTS systems are conducted with respect for the diversity and rights
 of all participants involved.
 
-![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-13.webp)
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-16.webp)
 
 Figure 12: Visualization of the MUSHRA score distributions per rater
 across three systems— FS2, ST2, and VITS, along with the reference (REF)
@@ -1582,7 +1596,7 @@ heights of some boxplots indicate significant variance in the scores of
 that rater. The variation in boxplot means across raters suggests a high
 level of inter-rater variance
 
-![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-14.webp)
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-17.webp)
 
 Figure 13: Visualization of the MUSHRA score distributions per rater
 across three systems— FS2, ST2, and VITS, along with the reference (REF)
@@ -1592,7 +1606,7 @@ heights of some boxplots indicate significant variance in the scores of
 that rater. The variation in boxplot means across raters suggests a high
 level of inter-rater variance
 
-![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-15.webp)
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-18.webp)
 
 Figure 14: Visualization of the MUSHRA score distributions per utterance
 across three systems— FS2, ST2, and VITS, along with the reference (REF)
@@ -1602,11 +1616,13 @@ for a system for a given utterance. The substantial heights of some
 boxplots indicate significant variance in the scores given by different
 raters for a single utterance.
 
-![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-16.webp)
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-19.webp)
 
 Figure 15: Visualization of the MUSHRA score distributions per utterance
 across three systems— FS2, ST2, and VITS, along with the reference (REF)
 and anchor (ANC) for Tamil.
+
+![](arxiv-2411-12719--bbd5ffef6a3a.figures/figure-20.svg)
 
 Figure 16: Guidelines presented to raters across multiple evaluation
 criteria in the MUSHRA-DG Test.
