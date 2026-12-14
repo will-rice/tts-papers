@@ -239,6 +239,8 @@ a specific target speech synthesis system.
 (b) Multi-Model Attribution in a Closed-World Setting: Classifies the
 synthetic audio as originating from one of several known models.
 
+![](arxiv-2411-14013--ea1abad8ab9b.figures/figure-3.svg)
+
 (c) Real vs. Synthetic Classification: Classifies whether the input is
 genuine human speech or synthetic.
 
@@ -610,6 +612,8 @@ spectrograms of 10,480 generated samples. As seen in the figure, the RFP
 exhibit distinct patterns, highlighting that different synthesis systems
 leave characteristic traces in the frequency domain. These differences
 form the basis for discriminating among models in attribution tasks.
+
+![](arxiv-2411-14013--ea1abad8ab9b.figures/figure-4.svg)
 
 Fig. 2: Extracted fingerprints $`\hat{\mathcal{F}}`$ from four speech
 synthesis systems, computed as the average residuals (Equation 1)
@@ -1036,9 +1040,13 @@ example, Fig. 3 shows the $`s_{\operatorname{md}}`$ between a target
 system’s RFP and various unseen inputs, including real audio, samples
 from other synthesis systems, and samples from the target system itself.
 
+![](arxiv-2411-14013--ea1abad8ab9b.figures/figure-5.svg)
+
 (a) ProDiff model attribution: Assessment by scoring unseen inputs from
 various sources with Mahalanobis distance, including samples generated
 by the ProDiff model itself, using the augmented LJSpeech benchmark.
+
+![](arxiv-2411-14013--ea1abad8ab9b.figures/figure-6.svg)
 
 (b) A02 model attribution: Assessment by scoring unseen inputs from
 various sources with Mahalanobis distance, including samples generated
