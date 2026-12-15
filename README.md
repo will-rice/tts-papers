@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3884 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3885 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                         | Source      |
 | ------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-11T10:53:23+00:00 | arxiv:2612.18324v1 | [WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models](papers/arxiv-2612-18324v1--2835d4ad3ed5.md)                                                | arxiv       |
 | 2026-12-10T03:04:08+00:00 | arxiv:2612.16022v1 | [LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS](papers/arxiv-2612-16022v1--1214810d849a.md)                                                | arxiv       |
 | 2026-12-09T21:15:46+00:00 | arxiv:2612.15798v1 | [Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters](papers/arxiv-2612-15798v1--8f6e1ef4a286.md)                       | arxiv       |
 | 2026-12-09T05:48:34+00:00 | arxiv:2612.14389v1 | [Xing-Audio Technical Report](papers/arxiv-2612-14389v1--e130464776be.md)                                                                                                                     | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 3884 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-01T11:40:11+00:00 | arxiv:2612.01594v1 | [Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants](papers/arxiv-2612-01594v1--8ca7bdaabfe4.md)                                                             | arxiv       |
 | 2026-12-01T09:13:05+00:00 | arxiv:2612.01343v1 | [BA: Right Words, Wrong Dialect. Standard Metrics Pick the Wrong Model for Egyptian Arabic Voice Cloning](papers/arxiv-2612-01343v1--95ac7dec085d.md)                                         | arxiv       |
 | 2026-12-01T06:04:53+00:00 | arxiv:2612.01053v1 | [Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution](papers/arxiv-2612-01053v1--4583f61b1064.md)                            | arxiv       |
-| 2026-12-01T03:15:22+00:00 | arxiv:2612.00824v1 | [UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis](papers/arxiv-2612-00824v1--fcc501336c48.md)                                                                             | arxiv       |
 
 <!-- papers-index:end -->
 
