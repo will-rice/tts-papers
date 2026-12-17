@@ -9,7 +9,7 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3897 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3898 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                | Source      |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
@@ -20,6 +20,7 @@ The 30 most recent of 3897 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-14T07:13:02+00:00 | arxiv:2612.21634v1 | [Budgeting Differential Privacy Across Disentangled Speech Components](papers/arxiv-2612-21634v1--ced2b93dca62.md)                                                                   | arxiv       |
 | 2026-12-14T02:44:50+00:00 | arxiv:2612.21367v1 | [EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders](papers/arxiv-2612-21367v1--f632ab2b208b.md)                                      | arxiv       |
 | 2026-12-14T00:00:00+00:00 | arxiv:2612.22396   | [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](papers/arxiv-2612-22396--300a2eb1619b.md)        | huggingface |
+| 2026-12-14T00:00:00+00:00 | arxiv:2612.21921   | [Fish Audio Automatic Turn Detection Technical Report](papers/arxiv-2612-21921--5d526fc70417.md)                                                                                     | huggingface |
 | 2026-12-14T00:00:00+00:00 | arxiv:2612.21487   | [Thanks for Failing: Better Test-Time Search from Wrong Attempts](papers/arxiv-2612-21487--928c40ed4188.md)                                                                          | huggingface |
 | 2026-12-13T14:11:46+00:00 | arxiv:2612.20795v1 | [Hojo-TTS-Light V2 Technical Report](papers/arxiv-2612-20795v1--f81d9daff315.md)                                                                                                     | arxiv       |
 | 2026-12-13T10:08:53+00:00 | arxiv:2612.20609v1 | [LISTEN: A General Listwise Speech Reward Model with Test-Time Position Debiasing](papers/arxiv-2612-20609v1--28caa0522e03.md)                                                       | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 3897 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-05T00:00:00+00:00 | arxiv:2612.09015   | [JELLO: Learning to Loop Diffusion Transformers for Reward Alignment](papers/arxiv-2612-09015--a73c9c55a11f.md)                                                                      | huggingface |
 | 2026-12-04T16:53:33+00:00 | arxiv:2612.07804v1 | [VoXtream3: Efficient Streaming Multilingual TTS](papers/arxiv-2612-07804v1--26e3dd433f8f.md)                                                                                        | arxiv       |
 | 2026-12-04T15:00:56+00:00 | arxiv:2612.07608v1 | [How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS](papers/arxiv-2612-07608v1--b6a5ced72edc.md)                                                | arxiv       |
-| 2026-12-04T08:52:09+00:00 | arxiv:2612.07089v1 | [Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets](papers/arxiv-2612-07089v1--409cbb292752.md)                                                              | arxiv       |
 
 <!-- papers-index:end -->
 
