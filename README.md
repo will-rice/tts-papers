@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3898 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3899 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                | Source      |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| 2026-12-16T17:55:25+00:00 | arxiv:2612.27068v1 | [Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](papers/arxiv-2612-27068v1--4cf505058324.md)                                                | arxiv       |
 | 2026-12-15T02:25:20+00:00 | arxiv:2612.23586v1 | [Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC](papers/arxiv-2612-23586v1--cc55f0ee8941.md)                  | arxiv       |
 | 2026-12-14T18:26:56+00:00 | arxiv:2612.22854v1 | [Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](papers/arxiv-2612-22854v1--2fac47b318ac.md)                                      | arxiv       |
 | 2026-12-14T10:12:50+00:00 | arxiv:2612.21896v1 | [BED: Boundary and Expansion Driven Framework for Accelerating Speech Generation](papers/arxiv-2612-21896v1--dbe6ac5208a5.md)                                                        | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 3898 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-05T00:37:02+00:00 | arxiv:2612.11830v1 | [SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing](papers/arxiv-2612-11830v1--899172faa7ca.md)                                                                   | arxiv       |
 | 2026-12-05T00:00:00+00:00 | arxiv:2612.09015   | [JELLO: Learning to Loop Diffusion Transformers for Reward Alignment](papers/arxiv-2612-09015--a73c9c55a11f.md)                                                                      | huggingface |
 | 2026-12-04T16:53:33+00:00 | arxiv:2612.07804v1 | [VoXtream3: Efficient Streaming Multilingual TTS](papers/arxiv-2612-07804v1--26e3dd433f8f.md)                                                                                        | arxiv       |
-| 2026-12-04T15:00:56+00:00 | arxiv:2612.07608v1 | [How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS](papers/arxiv-2612-07608v1--b6a5ced72edc.md)                                                | arxiv       |
 
 <!-- papers-index:end -->
 
