@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3899 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3901 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                | Source      |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| 2026-12-17T15:38:24+00:00 | arxiv:2612.28948v1 | [Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling](papers/arxiv-2612-28948v1--eda7c623b706.md)                     | arxiv       |
+| 2026-12-17T07:46:01+00:00 | arxiv:2612.28111v1 | [Improving Model Expressivity and Speaker Matching in Low-Latency Voice Conversion](papers/arxiv-2612-28111v1--baaa5f6cc886.md)                                                      | arxiv       |
 | 2026-12-16T17:55:25+00:00 | arxiv:2612.27068v1 | [Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](papers/arxiv-2612-27068v1--4cf505058324.md)                                                | arxiv       |
 | 2026-12-15T02:25:20+00:00 | arxiv:2612.23586v1 | [Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC](papers/arxiv-2612-23586v1--cc55f0ee8941.md)                  | arxiv       |
 | 2026-12-14T18:26:56+00:00 | arxiv:2612.22854v1 | [Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](papers/arxiv-2612-22854v1--2fac47b318ac.md)                                      | arxiv       |
@@ -41,8 +43,6 @@ The 30 most recent of 3899 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-07T03:42:50+00:00 | arxiv:2612.10275v1 | [One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning](papers/arxiv-2612-10275v1--1dcde095bcee.md)                                                             | arxiv       |
 | 2026-12-05T01:31:47+00:00 | arxiv:2612.08475v1 | [Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving](papers/arxiv-2612-08475v1--6032177d2eb5.md) | arxiv       |
 | 2026-12-05T00:37:02+00:00 | arxiv:2612.11830v1 | [SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing](papers/arxiv-2612-11830v1--899172faa7ca.md)                                                                   | arxiv       |
-| 2026-12-05T00:00:00+00:00 | arxiv:2612.09015   | [JELLO: Learning to Loop Diffusion Transformers for Reward Alignment](papers/arxiv-2612-09015--a73c9c55a11f.md)                                                                      | huggingface |
-| 2026-12-04T16:53:33+00:00 | arxiv:2612.07804v1 | [VoXtream3: Efficient Streaming Multilingual TTS](papers/arxiv-2612-07804v1--26e3dd433f8f.md)                                                                                        | arxiv       |
 
 <!-- papers-index:end -->
 
