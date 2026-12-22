@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3901 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3902 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                | Source      |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| 2026-12-18T07:52:02+00:00 | arxiv:2612.30247v1 | [Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation](papers/arxiv-2612-30247v1--b8163692691c.md)                                                            | arxiv       |
 | 2026-12-17T15:38:24+00:00 | arxiv:2612.28948v1 | [Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling](papers/arxiv-2612-28948v1--eda7c623b706.md)                     | arxiv       |
 | 2026-12-17T07:46:01+00:00 | arxiv:2612.28111v1 | [Improving Model Expressivity and Speaker Matching in Low-Latency Voice Conversion](papers/arxiv-2612-28111v1--baaa5f6cc886.md)                                                      | arxiv       |
 | 2026-12-16T17:55:25+00:00 | arxiv:2612.27068v1 | [Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](papers/arxiv-2612-27068v1--4cf505058324.md)                                                | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 3901 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-07T08:53:01+00:00 | arxiv:2612.10625v1 | [UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis](papers/arxiv-2612-10625v1--bb5099925e86.md)                     | arxiv       |
 | 2026-12-07T03:42:50+00:00 | arxiv:2612.10275v1 | [One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning](papers/arxiv-2612-10275v1--1dcde095bcee.md)                                                             | arxiv       |
 | 2026-12-05T01:31:47+00:00 | arxiv:2612.08475v1 | [Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving](papers/arxiv-2612-08475v1--6032177d2eb5.md) | arxiv       |
-| 2026-12-05T00:37:02+00:00 | arxiv:2612.11830v1 | [SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing](papers/arxiv-2612-11830v1--899172faa7ca.md)                                                                   | arxiv       |
 
 <!-- papers-index:end -->
 
