@@ -9,10 +9,16 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3907 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3913 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                                    | Source      |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-22T18:44:05+00:00 | arxiv:2612.37696v1 | [LAST: Towards Unifying Voice Conversion and Speaker Anonymization Across Languages](papers/arxiv-2612-37696v1--7ffdd91f0b9c.md)                                                                         | arxiv       |
+| 2026-12-22T12:20:03+00:00 | arxiv:2612.36904v1 | [HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation](papers/arxiv-2612-36904v1--1df8b6ef904c.md)                          | arxiv       |
+| 2026-12-22T12:11:20+00:00 | arxiv:2612.36890v1 | [RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech](papers/arxiv-2612-36890v1--1df64a735142.md)                                        | arxiv       |
+| 2026-12-22T10:50:31+00:00 | arxiv:2612.36760v1 | [FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis](papers/arxiv-2612-36760v1--42beb687a5b6.md)                                                                    | arxiv       |
+| 2026-12-22T09:51:15+00:00 | arxiv:2612.36670v1 | [Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features](papers/arxiv-2612-36670v1--f9fdeb1a6e3c.md)                                                                          | arxiv       |
+| 2026-12-22T08:21:57+00:00 | arxiv:2612.36528v1 | [CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue](papers/arxiv-2612-36528v1--9338d1908294.md)                                                                  | arxiv       |
 | 2026-12-21T23:11:05+00:00 | arxiv:2612.35993v1 | [One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection](papers/arxiv-2612-35993v1--d98b3938bda0.md)                                                                       | arxiv       |
 | 2026-12-21T09:42:46+00:00 | arxiv:2612.34401v1 | [Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony](papers/arxiv-2612-34401v1--c7cea396dc54.md) | arxiv       |
 | 2026-12-21T08:22:06+00:00 | arxiv:2612.34272v1 | [SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment](papers/arxiv-2612-34272v1--d4086c8cf62a.md)                                                                                   | arxiv       |
@@ -37,12 +43,6 @@ The 30 most recent of 3907 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-12T18:00:27+00:00 | arxiv:2612.20156v1 | [Irodori-TTS v5 Technical Report](papers/arxiv-2612-20156v1--b6acbdd0de02.md)                                                                                                                            | arxiv       |
 | 2026-12-11T10:53:23+00:00 | arxiv:2612.18324v1 | [WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models](papers/arxiv-2612-18324v1--2835d4ad3ed5.md)                                                           | arxiv       |
 | 2026-12-10T03:04:08+00:00 | arxiv:2612.16022v1 | [LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS](papers/arxiv-2612-16022v1--1214810d849a.md)                                                           | arxiv       |
-| 2026-12-09T21:15:46+00:00 | arxiv:2612.15798v1 | [Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters](papers/arxiv-2612-15798v1--8f6e1ef4a286.md)                                  | arxiv       |
-| 2026-12-09T05:48:34+00:00 | arxiv:2612.14389v1 | [Xing-Audio Technical Report](papers/arxiv-2612-14389v1--e130464776be.md)                                                                                                                                | arxiv       |
-| 2026-12-09T04:29:43+00:00 | arxiv:2612.14317v1 | [Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets](papers/arxiv-2612-14317v1--c902f644296b.md)                                                              | arxiv       |
-| 2026-12-09T00:00:00+00:00 | arxiv:2612.15631   | [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](papers/arxiv-2612-15631--8604e69a79a3.md)                                                                              | huggingface |
-| 2026-12-08T18:56:01+00:00 | arxiv:2612.13683v1 | [Streaming Speech Generation over CXL Shared Memory](papers/arxiv-2612-13683v1--0f79962b8234.md)                                                                                                         | arxiv       |
-| 2026-12-08T08:43:51+00:00 | arxiv:2612.12745v1 | [Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction](papers/arxiv-2612-12745v1--250fed253580.md)                                                    | arxiv       |
 
 <!-- papers-index:end -->
 
