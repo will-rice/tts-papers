@@ -9,10 +9,16 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3913 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3919 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                                    | Source      |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-23T21:08:37+00:00 | arxiv:2612.39974v1 | [SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It](papers/arxiv-2612-39974v1--5abf770904de.md)                                                                      | arxiv       |
+| 2026-12-23T10:38:45+00:00 | arxiv:2612.38800v1 | [Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot](papers/arxiv-2612-38800v1--3cf1f3ac5f0e.md)                                               | arxiv       |
+| 2026-12-23T10:33:30+00:00 | arxiv:2612.38790v1 | [Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech](papers/arxiv-2612-38790v1--c036ad77d22d.md)                                                           | arxiv       |
+| 2026-12-23T10:04:55+00:00 | arxiv:2612.38755v1 | [LeanTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming](papers/arxiv-2612-38755v1--392463c6cb52.md)                                                                                          | arxiv       |
+| 2026-12-23T09:04:35+00:00 | arxiv:2612.38633v1 | [VOX: Language Models Speak in Waveforms](https://arxiv.org/abs/2612.38633v1)                                                                                                                            | arxiv       |
+| 2026-12-23T08:35:18+00:00 | arxiv:2612.38581v1 | [ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation](papers/arxiv-2612-38581v1--7af1e417caea.md)                                       | arxiv       |
 | 2026-12-22T18:44:05+00:00 | arxiv:2612.37696v1 | [LAST: Towards Unifying Voice Conversion and Speaker Anonymization Across Languages](papers/arxiv-2612-37696v1--7ffdd91f0b9c.md)                                                                         | arxiv       |
 | 2026-12-22T12:20:03+00:00 | arxiv:2612.36904v1 | [HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation](papers/arxiv-2612-36904v1--1df8b6ef904c.md)                          | arxiv       |
 | 2026-12-22T12:11:20+00:00 | arxiv:2612.36890v1 | [RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech](papers/arxiv-2612-36890v1--1df64a735142.md)                                        | arxiv       |
@@ -37,12 +43,6 @@ The 30 most recent of 3913 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-14T00:00:00+00:00 | arxiv:2612.22396   | [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](papers/arxiv-2612-22396--300a2eb1619b.md)                            | huggingface |
 | 2026-12-14T00:00:00+00:00 | arxiv:2612.21921   | [Fish Audio Automatic Turn Detection Technical Report](papers/arxiv-2612-21921--5d526fc70417.md)                                                                                                         | huggingface |
 | 2026-12-14T00:00:00+00:00 | arxiv:2612.21487   | [Thanks for Failing: Better Test-Time Search from Wrong Attempts](papers/arxiv-2612-21487--928c40ed4188.md)                                                                                              | huggingface |
-| 2026-12-13T14:11:46+00:00 | arxiv:2612.20795v1 | [Hojo-TTS-Light V2 Technical Report](papers/arxiv-2612-20795v1--f81d9daff315.md)                                                                                                                         | arxiv       |
-| 2026-12-13T10:08:53+00:00 | arxiv:2612.20609v1 | [LISTEN: A General Listwise Speech Reward Model with Test-Time Position Debiasing](papers/arxiv-2612-20609v1--28caa0522e03.md)                                                                           | arxiv       |
-| 2026-12-12T18:32:10+00:00 | arxiv:2612.20173v1 | [Fine-Tuning Orpheus-3B for Tajik Speech Synthesis](papers/arxiv-2612-20173v1--7c716554c7f3.md)                                                                                                          | arxiv       |
-| 2026-12-12T18:00:27+00:00 | arxiv:2612.20156v1 | [Irodori-TTS v5 Technical Report](papers/arxiv-2612-20156v1--b6acbdd0de02.md)                                                                                                                            | arxiv       |
-| 2026-12-11T10:53:23+00:00 | arxiv:2612.18324v1 | [WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models](papers/arxiv-2612-18324v1--2835d4ad3ed5.md)                                                           | arxiv       |
-| 2026-12-10T03:04:08+00:00 | arxiv:2612.16022v1 | [LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS](papers/arxiv-2612-16022v1--1214810d849a.md)                                                           | arxiv       |
 
 <!-- papers-index:end -->
 
