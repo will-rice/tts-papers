@@ -9,7 +9,7 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3919 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3920 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                                    | Source      |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
@@ -19,6 +19,7 @@ The 30 most recent of 3919 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-23T10:04:55+00:00 | arxiv:2612.38755v1 | [LeanTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming](papers/arxiv-2612-38755v1--392463c6cb52.md)                                                                                          | arxiv       |
 | 2026-12-23T09:04:35+00:00 | arxiv:2612.38633v1 | [VOX: Language Models Speak in Waveforms](papers/arxiv-2612-38633v1--04692e81535e.md)                                                                                                                    | arxiv       |
 | 2026-12-23T08:35:18+00:00 | arxiv:2612.38581v1 | [ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation](papers/arxiv-2612-38581v1--7af1e417caea.md)                                       | arxiv       |
+| 2026-12-23T00:00:00+00:00 | arxiv:2612.38166   | [AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills](papers/arxiv-2612-38166--36363acd1182.md)                                                                               | huggingface |
 | 2026-12-22T18:44:05+00:00 | arxiv:2612.37696v1 | [LAST: Towards Unifying Voice Conversion and Speaker Anonymization Across Languages](papers/arxiv-2612-37696v1--7ffdd91f0b9c.md)                                                                         | arxiv       |
 | 2026-12-22T12:20:03+00:00 | arxiv:2612.36904v1 | [HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation](papers/arxiv-2612-36904v1--1df8b6ef904c.md)                          | arxiv       |
 | 2026-12-22T12:11:20+00:00 | arxiv:2612.36890v1 | [RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech](papers/arxiv-2612-36890v1--1df64a735142.md)                                        | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 3919 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-14T02:44:50+00:00 | arxiv:2612.21367v1 | [EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders](papers/arxiv-2612-21367v1--f632ab2b208b.md)                                                          | arxiv       |
 | 2026-12-14T00:00:00+00:00 | arxiv:2612.22396   | [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](papers/arxiv-2612-22396--300a2eb1619b.md)                            | huggingface |
 | 2026-12-14T00:00:00+00:00 | arxiv:2612.21921   | [Fish Audio Automatic Turn Detection Technical Report](papers/arxiv-2612-21921--5d526fc70417.md)                                                                                                         | huggingface |
-| 2026-12-14T00:00:00+00:00 | arxiv:2612.21487   | [Thanks for Failing: Better Test-Time Search from Wrong Attempts](papers/arxiv-2612-21487--928c40ed4188.md)                                                                                              | huggingface |
 
 <!-- papers-index:end -->
 
