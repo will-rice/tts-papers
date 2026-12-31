@@ -9,10 +9,13 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3930 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3933 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                                    | Source      |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-30T03:48:55+00:00 | arxiv:2612.47688v1 | [VocAxis: A Vocoder Axis for Speech Deepfake Detection Using Whitened Representations from Frozen Self-Supervised Encoders](papers/arxiv-2612-47688v1--bf1516be870a.md)                                  | arxiv       |
+| 2026-12-29T20:44:15+00:00 | arxiv:2612.47343v1 | [Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech](papers/arxiv-2612-47343v1--036e178263ae.md)                                                                         | arxiv       |
+| 2026-12-29T09:41:01+00:00 | arxiv:2612.46294v1 | [LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech](papers/arxiv-2612-46294v1--04423405254d.md)                                                                              | arxiv       |
 | 2026-12-29T04:17:34+00:00 | arxiv:2612.45903v1 | [Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction](papers/arxiv-2612-45903v1--557556aad710.md)                                | arxiv       |
 | 2026-12-29T01:15:30+00:00 | arxiv:2612.45736v1 | [TideSVC: Disentangled Bilingual Singing Voice Conversion with Pitch-Aware Interaction and Unified Streaming](papers/arxiv-2612-45736v1--c24e7fc80643.md)                                                | arxiv       |
 | 2026-12-28T18:17:57+00:00 | arxiv:2612.45296v1 | [OMNIVIA Technical Report](papers/arxiv-2612-45296v1--0ad4a4650f8e.md)                                                                                                                                   | arxiv       |
@@ -40,9 +43,6 @@ The 30 most recent of 3930 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-21T09:42:46+00:00 | arxiv:2612.34401v1 | [Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony](papers/arxiv-2612-34401v1--c7cea396dc54.md) | arxiv       |
 | 2026-12-21T08:22:06+00:00 | arxiv:2612.34272v1 | [SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment](papers/arxiv-2612-34272v1--d4086c8cf62a.md)                                                                                   | arxiv       |
 | 2026-12-20T22:25:48+00:00 | arxiv:2612.33701v1 | [RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing](papers/arxiv-2612-33701v1--648068f3f353.md)                                                                              | arxiv       |
-| 2026-12-18T07:52:02+00:00 | arxiv:2612.30247v1 | [Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation](papers/arxiv-2612-30247v1--b8163692691c.md)                                                                                | arxiv       |
-| 2026-12-18T00:00:00+00:00 | arxiv:2612.31735   | [NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks](papers/arxiv-2612-31735--2ff6b5648ac7.md)                                                      | huggingface |
-| 2026-12-17T15:38:24+00:00 | arxiv:2612.28948v1 | [Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling](papers/arxiv-2612-28948v1--eda7c623b706.md)                                         | arxiv       |
 
 <!-- papers-index:end -->
 
