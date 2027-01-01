@@ -9,11 +9,12 @@ https://www.alphaxiv.org/shared/folder/019f5653-7a1f-7c43-bf09-6cce5f1541fe
 
 # Papers
 
-The 30 most recent of 3933 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 3934 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                                    | Source      |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
 | 2026-12-30T03:48:55+00:00 | arxiv:2612.47688v1 | [VocAxis: A Vocoder Axis for Speech Deepfake Detection Using Whitened Representations from Frozen Self-Supervised Encoders](papers/arxiv-2612-47688v1--bf1516be870a.md)                                  | arxiv       |
+| 2026-12-30T00:00:00+00:00 | arxiv:2612.47778   | [ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction](papers/arxiv-2612-47778--edf55bd824d1.md)                                                                            | huggingface |
 | 2026-12-29T20:44:15+00:00 | arxiv:2612.47343v1 | [Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech](papers/arxiv-2612-47343v1--036e178263ae.md)                                                                         | arxiv       |
 | 2026-12-29T09:41:01+00:00 | arxiv:2612.46294v1 | [LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech](papers/arxiv-2612-46294v1--04423405254d.md)                                                                              | arxiv       |
 | 2026-12-29T04:17:34+00:00 | arxiv:2612.45903v1 | [Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction](papers/arxiv-2612-45903v1--557556aad710.md)                                | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 3933 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-21T23:11:05+00:00 | arxiv:2612.35993v1 | [One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection](papers/arxiv-2612-35993v1--d98b3938bda0.md)                                                                       | arxiv       |
 | 2026-12-21T09:42:46+00:00 | arxiv:2612.34401v1 | [Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony](papers/arxiv-2612-34401v1--c7cea396dc54.md) | arxiv       |
 | 2026-12-21T08:22:06+00:00 | arxiv:2612.34272v1 | [SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment](papers/arxiv-2612-34272v1--d4086c8cf62a.md)                                                                                   | arxiv       |
-| 2026-12-20T22:25:48+00:00 | arxiv:2612.33701v1 | [RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing](papers/arxiv-2612-33701v1--648068f3f353.md)                                                                              | arxiv       |
 
 <!-- papers-index:end -->
 
